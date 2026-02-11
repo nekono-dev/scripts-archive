@@ -1,0 +1,25 @@
+{
+  "lexicon": 1,
+  "id": "com.example.test",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "test record",
+      "key": "tid",
+      "record": {
+        "type": "object",
+        "required": ["text"],
+        "properties": {
+          "text": {
+            "type": "string",
+            "maxLength": 280
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "datetime"
+          }
+        }
+      }
+    }
+  }
+}
